@@ -161,7 +161,9 @@ function App() {
       {sectionTop('AN OPEN INVITATION', '04 / CONNECT')}
       <div className="contact-main"><div><h2>Let’s Connect<br /><em>and keep learning.</em></h2><p>Thank you for exploring my UI/UX design portfolio. I’m always interested in learning, improving, and exploring new design opportunities.</p></div>
         <div className="contact-card"><span>GET IN TOUCH</span><h3>Iqra Sultan</h3><p>Software Engineering Student</p><p>Jinnah University for Women</p>
-          {[['Email', 'Add your email address'], ['LinkedIn', 'Add your profile link'], ['Figma', 'Add your profile link']].map(([label, placeholder]) => <div className="editable" key={label}><b>{label}</b><span>{placeholder}</span></div>)}
+          <a className="editable" href="mailto:iqrasultan8731@gmail.com"><b>Email</b><span>iqrasultan8731@gmail.com</span></a>
+          <a className="editable" href="https://www.linkedin.com/in/iqra-sultan-6912b732a/" target="_blank" rel="noreferrer"><b>LinkedIn</b><span>View profile ↗</span></a>
+          <div className="editable"><b>Figma</b><span>Add your profile link</span></div>
         </div>
       </div>
     </section>
